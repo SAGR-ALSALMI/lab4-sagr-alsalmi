@@ -1,0 +1,100 @@
+/* تنسيق الصفحة */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f6;
+    direction: rtl;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* العنوان الرئيسي */
+h1 {
+    color: #263b5e;
+}
+
+/* حاوية نموذج الإضافة */
+.form-container {
+    background-color: white;
+    width: 350px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+/* تنسيق النموذج */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* زر الإضافة */
+button {
+    background-color: #1769aa;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0c477a;
+}
+
+/* الحاوية التي تجمع بطاقات الطلاب */
+.students-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* حاوية الطالب الواحد */
+.student-card {
+    background-color: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+    transition: 0.3s;
+}
+
+/* حركة عند مرور الماوس */
+.student-card:hover {
+    transform: translateY(-5px);
+}
+
+/* صورة الطالب */
+.student-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* اسم الطالب */
+.student-card h3 {
+    color: #263b5e;
+}
+
+/* حالة النجاح */
+.success {
+    color: green;
+    font-weight: bold;
+}
+
+/* حالة الرسوب */
+.fail {
+    color: red;
+    font-weight: bold;
+}
